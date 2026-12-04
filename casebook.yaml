@@ -18,3 +18,8 @@ blueprints:
     questions: []       # slugs of the research question pages in the casebook
     since:              # YYYY-MM-DD
     until:              # set when the project stops feeding the blueprint
+  - slug: rag-tools            # repository aihpi/blueprint-rag-tools
+    case: sentra              # the [case] tag in the casebook
+    questions: []       # slugs of the research question pages in the casebook
+    since:              # YYYY-MM-DD
+    until:              # set when the project stops feeding the blueprint
