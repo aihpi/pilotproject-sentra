@@ -16,7 +16,7 @@ spec:
     spec:
       containers:
         - name: frontend
-          image: ghcr.io/aihpi/pilotproject-sentra/frontend:sha-c427a05
+          image: ghcr.io/aihpi/pilotproject-sentra/frontend:sha-bee6275
           ports:
             - containerPort: 80
           env:
