@@ -5,6 +5,7 @@ labels: ["bug"]
 # template that was used. Set here rather than by hand: a type nobody
 # remembers to pick is a type that is always empty.
 type: Bug
+projects: ["aihpi/13"]
 body:
   - type: markdown
     attributes:
