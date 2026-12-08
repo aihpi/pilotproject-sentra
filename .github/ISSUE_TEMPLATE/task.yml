@@ -5,6 +5,7 @@ description: One unit of work belonging to a feature
 # came out unlabelled and this template looked like it was working.
 labels: ["task"]
 type: Task
+projects: ["aihpi/13"]
 body:
   - type: markdown
     attributes:
